@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Soulsched: make time for your soul</title>
+<meta name="description" content="Pick a practice, choose a time and put it in your calendar. Soulsched helps you keep time for meditation, breathing, walking, journaling and rest.">
+<link rel="canonical" href="https://soulsched.com/">
+<meta property="og:title" content="Soulsched">
+<meta property="og:description" content="Pick a practice, choose a time and put it in your calendar.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://soulsched.com/">
+<meta name="theme-color" content="#12394a">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Young+Serif&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#plan">Skip to the planner</a>
+<header class="band">
+  <a class="logo" href="#top">Soulsched</a>
+  <nav aria-label="Main"><a href="#practices">Practices</a><a href="#how">How it works</a><a href="#questions">Questions</a></nav>
+</header>
+<main id="top">
+<section class="hero">
+  <svg id="scene" viewBox="0 0 1200 620" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop id="s1"/><stop id="s2" offset="1"/></linearGradient>
+      <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop id="w1"/><stop offset="1" stop-color="#12394a"/></linearGradient>
+      <radialGradient id="glow"><stop stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    </defs>
+    <rect width="1200" height="620" fill="url(#sky)"/>
+    <g id="stars" fill="#fff"></g>
+    <g id="sun"><circle r="150" fill="url(#glow)"/><circle id="disc" r="44"/></g>
+    <path id="far" d="M0 400C130 330 210 350 330 385S560 300 700 350s220 40 310-10 140-20 190 0V470H0Z"/>
+    <path id="mid" d="M0 440c120-60 230-50 340-15s190 20 260 15 180-70 330-55 200 20 270 45v60H0Z"/>
+    <rect y="462" width="1200" height="158" fill="url(#water)"/>
+    <g id="shine"></g>
+    <path d="M0 620V520c90-30 200-22 300 12s170 60 260 88Z" fill="#0b2733"/>
+    <path d="M1200 620V500c-90-10-190 16-280 58s-130 50-200 62Z" fill="#0b2733"/>
+    <g transform="translate(905)"><g fill="#0b2733"><path d="M196 520c-3-60-2-110 4-160l8 0c2 50 4 100 6 160Z"/><path d="M203 250c52 6 88 44 82 88-5 38-44 52-82 50s-80-12-82-52 32-80 82-86Z"/></g>
+    <path d="M205 262c44 8 70 42 68 76-20-34-42-54-68-76Z" fill="#1d5262"/></g>
+    <g fill="#0b2733" transform="translate(30 5)"><circle cx="978" cy="478" r="13"/><path d="M978 492c17 0 23 14 24 34 14 4 26 8 26 15H928c0-7 12-11 26-15 1-20 7-34 24-34Z"/></g>
+  </svg>
+  <div class="title band"><h1>Make time for your soul</h1><p>Pick a practice, choose a time and put it in your calendar.</p></div>
+</section>
+
+<section class="plan band" id="plan" aria-labelledby="ph">
+  <h2 id="ph" class="sr">Plan your time</h2>
+  <form id="form">
+    <fieldset><legend>Practice</legend><div class="chips" id="chips"></div></fieldset>
+    <div class="row">
+      <label for="date">Day<input type="date" id="date" required></label>
+      <label for="len">Length<select id="len"><option value="5">5 minutes</option><option value="10">10 minutes</option><option value="15">15 minutes</option><option value="20">20 minutes</option><option value="30">30 minutes</option><option value="45">45 minutes</option><option value="60">1 hour</option></select></label>
+      <label for="rep">Repeat<select id="rep"><option value="">Just once</option><option value="DAILY">Every day</option><option value="WEEKLY">Every week</option></select></label>
+    </div>
+    <label for="time" class="time">Time <output id="clock" for="time"></output><input type="range" id="time" min="0" max="1425" step="15"></label>
+    <p id="sum" aria-live="polite"></p>
+    <div class="go"><button type="submit">Download calendar file</button><a id="gcal" target="_blank" rel="noopener">Open in Google Calendar</a></div>
+  </form>
+</section>
+
+<section class="band pract" id="practices"><h2>Six ways to spend it</h2><ul id="list"></ul></section>
+
+<section class="band how" id="how">
+  <h2>From good intention to a real appointment</h2>
+  <div><p><b>Choose.</b> Start with the practice you would actually do on a tired day, and keep it short.</p>
+  <p><b>Place it.</b> Drag the time and watch the sky change. Set it to repeat if you want a rhythm.</p>
+  <p><b>Keep it.</b> Add it to your calendar, so the time is taken before anything else asks for it.</p></div>
+</section>
+
+<section class="band ask" id="questions">
+  <h2>Questions</h2>
+  <div>
+  <details open><summary>Which calendars does it work with?</summary><p>The calendar file opens in Apple Calendar, Outlook and most other calendar apps. For Google Calendar, use the second button.</p></details>
+  <details><summary>Do I need an account?</summary><p>No. Choose your time and add it to the calendar you already use.</p></details>
+  <details><summary>Where does my plan go?</summary><p>The planner runs in your browser and doesn’t send your plan to Soulsched. If you choose Google Calendar, the details are passed to Google so it can fill in the event.</p></details>
+  <details><summary>Is this medical advice?</summary><p>No. These are simple everyday practices. If you are unwell or struggling, please speak to a health professional.</p></details>
+  </div>
+</section>
+</main>
+<footer class="band"><a class="logo" href="#top">Soulsched</a><a href="#plan">Plan your time</a></footer>
+<script src="script.js"></script>
+</body>
+</html>
