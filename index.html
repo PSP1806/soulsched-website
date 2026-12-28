@@ -3,85 +3,131 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Soulsched: make time for your soul</title>
-<meta name="description" content="Pick a practice, choose a time and put it in your calendar. Soulsched helps you keep time for meditation, breathing, walking, journaling and rest.">
+<title>SoulSched | Gentle care for sensitive skin</title>
+<meta name="description" content="SoulSched makes cosmetics for adults with sensitive skin. Our first product is a hair oil.">
 <link rel="canonical" href="https://soulsched.com/">
-<meta property="og:title" content="Soulsched">
-<meta property="og:description" content="Pick a practice, choose a time and put it in your calendar.">
+<meta property="og:title" content="SoulSched">
+<meta property="og:description" content="Cosmetics for adults with sensitive skin. First up: SoulSched Hair Oil.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://soulsched.com/">
-<meta name="theme-color" content="#12394a">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:image" content="https://soulsched.com/img/og.jpg">
+<meta name="theme-color" content="#4F9CF5">
+<link rel="icon" href="img/favicon.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Young+Serif&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<a class="skip" href="#plan">Skip to the planner</a>
-<header class="band">
-  <a class="logo" href="#top">Soulsched</a>
-  <nav aria-label="Main"><a href="#practices">Practices</a><a href="#how">How it works</a><a href="#questions">Questions</a></nav>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#main" aria-label="SoulSched, home"><img src="img/mark.png" alt="" width="54" height="33"><span>SOULSCHED</span></a>
+    <nav aria-label="Main">
+      <a href="#hair-oil">Hair oil</a>
+      <a href="#sensitive">Sensitive skin</a>
+      <a href="#patch">Patch test</a>
+    </nav>
+  </div>
 </header>
-<main id="top">
+
+<main id="main">
 <section class="hero">
-  <svg id="scene" viewBox="0 0 1200 620" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
-    <defs>
-      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop id="s1"/><stop id="s2" offset="1"/></linearGradient>
-      <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop id="w1"/><stop offset="1" stop-color="#12394a"/></linearGradient>
-      <radialGradient id="glow"><stop stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
-    </defs>
-    <rect width="1200" height="620" fill="url(#sky)"/>
-    <g id="stars" fill="#fff"></g>
-    <g id="sun"><circle r="150" fill="url(#glow)"/><circle id="disc" r="44"/></g>
-    <path id="far" d="M0 400C130 330 210 350 330 385S560 300 700 350s220 40 310-10 140-20 190 0V470H0Z"/>
-    <path id="mid" d="M0 440c120-60 230-50 340-15s190 20 260 15 180-70 330-55 200 20 270 45v60H0Z"/>
-    <rect y="462" width="1200" height="158" fill="url(#water)"/>
-    <g id="shine"></g>
-    <path d="M0 620V520c90-30 200-22 300 12s170 60 260 88Z" fill="#0b2733"/>
-    <path d="M1200 620V500c-90-10-190 16-280 58s-130 50-200 62Z" fill="#0b2733"/>
-    <g transform="translate(905)"><g fill="#0b2733"><path d="M196 520c-3-60-2-110 4-160l8 0c2 50 4 100 6 160Z"/><path d="M203 250c52 6 88 44 82 88-5 38-44 52-82 50s-80-12-82-52 32-80 82-86Z"/></g>
-    <path d="M205 262c44 8 70 42 68 76-20-34-42-54-68-76Z" fill="#1d5262"/></g>
-    <g fill="#0b2733" transform="translate(30 5)"><circle cx="978" cy="478" r="13"/><path d="M978 492c17 0 23 14 24 34 14 4 26 8 26 15H928c0-7 12-11 26-15 1-20 7-34 24-34Z"/></g>
-  </svg>
-  <div class="title band"><h1>Make time for your soul</h1><p>Pick a practice, choose a time and put it in your calendar.</p></div>
-</section>
-
-<section class="plan band" id="plan" aria-labelledby="ph">
-  <h2 id="ph" class="sr">Plan your time</h2>
-  <form id="form">
-    <fieldset><legend>Practice</legend><div class="chips" id="chips"></div></fieldset>
-    <div class="row">
-      <label for="date">Day<input type="date" id="date" required></label>
-      <label for="len">Length<select id="len"><option value="5">5 minutes</option><option value="10">10 minutes</option><option value="15">15 minutes</option><option value="20">20 minutes</option><option value="30">30 minutes</option><option value="45">45 minutes</option><option value="60">1 hour</option></select></label>
-      <label for="rep">Repeat<select id="rep"><option value="">Just once</option><option value="DAILY">Every day</option><option value="WEEKLY">Every week</option></select></label>
+  <div class="wrap hero-grid">
+    <div class="copy">
+      <p class="eyebrow">Cosmetics for sensitive skin</p>
+      <h1>Gentle care for grown-up, sensitive skin.</h1>
+      <p class="lede">SoulSched makes cosmetics for adults whose skin reacts easily. We are starting with one product, made with care: a hair oil.</p>
+      <div class="cta">
+        <a class="btn" href="#hair-oil">Meet the hair oil</a>
+        <a class="link" href="#patch">How to patch test</a>
+      </div>
     </div>
-    <label for="time" class="time">Time <output id="clock" for="time"></output><input type="range" id="time" min="0" max="1425" step="15"></label>
-    <p id="sum" aria-live="polite"></p>
-    <div class="go"><button type="submit">Download calendar file</button><a id="gcal" target="_blank" rel="noopener">Open in Google Calendar</a></div>
-  </form>
+    <figure class="hero-art" aria-hidden="true">
+      <div class="sun"></div>
+      <img class="hero-logo" src="img/logo.png" alt="" width="900" height="528">
+    </figure>
+  </div>
 </section>
 
-<section class="band pract" id="practices"><h2>Six ways to spend it</h2><ul id="list"></ul></section>
-
-<section class="band how" id="how">
-  <h2>From good intention to a real appointment</h2>
-  <div><p><b>Choose.</b> Start with the practice you would actually do on a tired day, and keep it short.</p>
-  <p><b>Place it.</b> Drag the time and watch the sky change. Set it to repeat if you want a rhythm.</p>
-  <p><b>Keep it.</b> Add it to your calendar, so the time is taken before anything else asks for it.</p></div>
+<section class="product" id="hair-oil">
+  <div class="wrap product-grid">
+    <figure class="bottle-wrap" aria-label="Illustration of the SoulSched hair oil bottle">
+      <svg viewBox="0 0 320 420" class="bottle" role="img" aria-label="SoulSched hair oil bottle">
+        <defs>
+          <linearGradient id="oil" x1="0" x2="1"><stop offset="0" stop-color="#f6c66b"/><stop offset=".55" stop-color="#e9a948"/><stop offset="1" stop-color="#c98422"/></linearGradient>
+          <linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+        </defs>
+        <ellipse cx="160" cy="400" rx="110" ry="12" fill="#37434A" opacity=".12"/>
+        <rect x="132" y="22" width="56" height="70" rx="10" fill="#37434A"/>
+        <rect x="140" y="84" width="40" height="26" fill="#2b353b"/>
+        <path d="M110 112h100q34 0 34 34v222q0 26-26 26H102q-26 0-26-26V146q0-34 34-34z" fill="url(#oil)"/>
+        <path d="M94 150q0-22 22-22h10v250h-6q-26 0-26-24z" fill="url(#shine)"/>
+        <rect x="96" y="196" width="128" height="150" rx="12" fill="#fff"/>
+        <image href="img/mark.png" x="122" y="212" width="76" height="47"/>
+        <text x="160" y="290" text-anchor="middle" font-family="Nunito Sans, sans-serif" font-weight="700" font-size="17" letter-spacing="2" fill="#37434A">SOULSCHED</text>
+        <text x="160" y="314" text-anchor="middle" font-family="Nunito Sans, sans-serif" font-size="12" letter-spacing="3" fill="#4F9CF5">HAIR OIL</text>
+      </svg>
+    </figure>
+    <div>
+      <p class="eyebrow">Product 01 · Coming soon</p>
+      <h2>SoulSched Hair Oil</h2>
+      <p class="lede">Our first product, made for adults with sensitive skin and scalp.</p>
+      <ul class="facts">
+        <li><b>Who it's for</b><span>Adults with sensitive skin who want a hair oil they can feel at ease with.</span></li>
+        <li><b>Ingredients</b><span>We will publish the full ingredient list here and on the pack before launch.</span></li>
+        <li><b>Size and price</b><span>To be announced at launch.</span></li>
+      </ul>
+    </div>
+  </div>
 </section>
 
-<section class="band ask" id="questions">
-  <h2>Questions</h2>
-  <div>
-  <details open><summary>Which calendars does it work with?</summary><p>The calendar file opens in Apple Calendar, Outlook and most other calendar apps. For Google Calendar, use the second button.</p></details>
-  <details><summary>Do I need an account?</summary><p>No. Choose your time and add it to the calendar you already use.</p></details>
-  <details><summary>Where does my plan go?</summary><p>The planner runs in your browser and doesn’t send your plan to Soulsched. If you choose Google Calendar, the details are passed to Google so it can fill in the event.</p></details>
-  <details><summary>Is this medical advice?</summary><p>No. These are simple everyday practices. If you are unwell or struggling, please speak to a health professional.</p></details>
+<section class="sensitive" id="sensitive">
+  <div class="wrap">
+    <p class="eyebrow">Why SoulSched</p>
+    <h2>Made with sensitive skin in mind, from the first product.</h2>
+    <div class="cards">
+      <article><span class="num">01</span><h3>Grown-up skin</h3><p>SoulSched is a brand for adults. Our products are made for grown-up skin and grown-up routines.</p></article>
+      <article><span class="num">02</span><h3>One product at a time</h3><p>We are starting with a single hair oil, so we can get it right before we add more.</p></article>
+      <article><span class="num">03</span><h3>Everything on the label</h3><p>The full ingredient list will be on this site and on every pack, so you can check it before you buy.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="patch" id="patch">
+  <div class="wrap patch-grid">
+    <div>
+      <p class="eyebrow">Good habit</p>
+      <h2>Patch test anything new.</h2>
+      <p class="lede">If your skin reacts easily, try a new product on a small area first. It applies to any hair oil, including ours.</p>
+    </div>
+    <ol class="steps">
+      <li><b>Pick a small spot.</b> The inside of your elbow or just behind the ear works well.</li>
+      <li><b>Apply a little.</b> Use the product as you normally would, on that spot only.</li>
+      <li><b>Wait and watch.</b> Give it at least two days, longer if your skin is very reactive.</li>
+      <li><b>Stop if it reacts.</b> Redness, itching, burning or swelling means it is not for you. If the reaction is severe, see a doctor.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="soon">
+  <div class="wrap soon-box">
+    <img src="img/mark.png" alt="" width="120" height="74">
+    <div>
+      <h2>Launching soon.</h2>
+      <p>The SoulSched hair oil is on its way. Check back here for the ingredient list, price and where to buy.</p>
+    </div>
   </div>
 </section>
 </main>
-<footer class="band"><a class="logo" href="#top">Soulsched</a><a href="#plan">Plan your time</a></footer>
-<script src="script.js"></script>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <a class="brand" href="#main"><img src="img/mark.png" alt="" width="44" height="27"><span>SOULSCHED</span></a>
+    <p class="fine">Cosmetics for adults with sensitive skin. This site gives general information and is not medical advice.</p>
+    <p class="fine">© 2026 SoulSched</p>
+  </div>
+</footer>
 </body>
 </html>
